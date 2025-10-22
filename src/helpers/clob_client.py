@@ -10,7 +10,7 @@ def create_clob_client() -> ClobClient:
     load_dotenv()
 
     chain_id = POLYGON
-    host = os.getenv('HOST')
+    host = os.getenv('CLOB_HOST')
     key = os.getenv('PK')
 
     if os.getenv('CLOB_API_KEY'):

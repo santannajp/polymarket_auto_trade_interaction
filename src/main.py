@@ -23,7 +23,7 @@ set_allowances()
 generate_api_keys()
 
 # Step 4: Find the condition ID for the market you want to trade and retrieve market info from CLOB
-market = get_market('0xbb96f092cb5d54138c6af2ae824bb276c3e20969fb2acfced30ac7f88f60862e')
+market = get_market('15974786252393396629980467963784550802583781222733347534844974829144359265969')
 yes_token = next((item for item in market['tokens'] if item.get('outcome') == 'Yes'), None)
 
 # Step 5: Fill order data and choose the side you want to buy

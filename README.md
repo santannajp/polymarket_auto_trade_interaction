@@ -1,30 +1,41 @@
 # polymarket-auto-trade-example
 
-This project demonstrates how to interact programmatically with Polymarket CLOB API. It includes step-by-step examples for:
-1. Generating a wallet.
-2. Setting allowances.
-3. Creating an API key.
-4. Retrieving market data.
-5. Trading on specific markets.
+Este projeto demonstra como interagir com a API CLOB da Polymarket.
+Ele inclui exemplos passo a passo para:
 
-The project aims to help developers understand the basics of interacting with Polymarket, focusing on simplicity and practicality.
-Use this code at your own risk, this is just a showcase of possible functionality of said library and API.
+Gerar uma carteira.
 
+Definir permissões (allowances).
 
-# Quick Start
+Criar uma chave API.
 
-- Install requirements, start main.py and generate a new wallet
-- Fund wallet with Matic and USDC.e
-- Find condition_id for market you need and update it in main.py
-- Fill order data
-- Done! If you followed all steps above you should have successfully made trade on Polymarket via CLOB
-	
-## Requirements
-	Python 3.9+
-  Dependencies listed in requirements.txt
+Obter dados de mercado.
 
-## Sidenotes
+Realizar negociações em mercados específicos.
 
-- Yotube video with more explanation - https://www.youtube.com/watch?v=ZbFTmDgSe_4
-- Polymarket CLOB API - https://docs.polymarket.com/
-- Polymarket CLOB Python client - https://github.com/Polymarket/py-clob-client
+O objetivo do projeto é ajudar desenvolvedores a entender o básico da interação com a Polymarket, com foco na simplicidade e praticidade.
+Use este código por sua conta e risco — ele serve apenas como uma demonstração das possíveis funcionalidades da biblioteca e da API mencionadas.
+
+# Início Rápido
+
+Instale os requisitos, inicie o arquivo main.py e gere uma nova carteira.
+
+Adicione fundos à carteira com Matic e USDC.e.
+
+Encontre o condition_id do mercado desejado e atualize-o em main.py.
+
+Preencha os dados da ordem.
+
+Pronto! Se você seguiu todos os passos acima, deve ter conseguido realizar uma negociação na Polymarket via CLOB.
+
+Requisitos
+
+Python 3.9+
+
+Dependências listadas em requirements.txt
+
+Observações
+
+Documentação da API CLOB da Polymarket: https://docs.polymarket.com/
+
+Cliente Python da API CLOB da Polymarket: https://github.com/Polymarket/py-clob-client
